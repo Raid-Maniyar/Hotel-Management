@@ -1,0 +1,49 @@
+{
+  "rooms": [
+    {
+      "id": "1",
+      "type": "Standard",
+      "price": 1500,
+      "available": true
+    },
+    {
+      "id": "2",
+      "type": "Deluxe",
+      "price": 2500,
+      "available": true
+    },
+    {
+      "id": "3",
+      "type": "Premium Suite",
+      "price": 4500,
+      "available": true
+    },
+    {
+      "id": "4",
+      "type": "Ocean View",
+      "price": 3500,
+      "available": false
+    }
+  ],
+  "reservations": [
+    {
+      "id": "8040",
+      "name": "dummy",
+      "roomId": "3",
+      "roomType": "Premium Suite",
+      "price": 4500,
+      "checkIn": "2026-03-02",
+      "checkOut": "2026-03-07"
+    },
+    {
+      "id": "e505",
+      "name": "Maniyar RAID",
+      "roomId": "2",
+      "roomType": "Deluxe",
+      "price": 2500,
+      "checkIn": "2026-03-12",
+      "checkOut": "2026-03-12"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
